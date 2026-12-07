@@ -8,3 +8,4 @@
 * [Quick vim tips](./sub/quick-vim.md)
 * [Opinionated bash script for cats](./bin/example-script.bash)
 * [Pleasant CLI markdown viewer](./bin/view-markdown.bash)
+* [Utilities for photo magic](./bin/photo-utils.md)
